@@ -1,57 +1,57 @@
-# Pages placed under these sections will be shown on homepage and archive page.
-mainSections = ["post"]
-# Output page's full content in RSS.
+# ─────────────────────────────────────────────────────────────
+# PaperMod theme params
+# Full reference: https://github.com/adityatelange/hugo-PaperMod/wiki/Variables
+# ─────────────────────────────────────────────────────────────
+
+env         = "production"
+title       = "jongminzz.dev"
+description = "백엔드·인프라·관측 가능성을 기록하는 개발 블로그"
+keywords    = ["backend", "infra", "devops", "java", "spring", "datadog", "aws"]
+author      = "jongminzz"
+
+# Only posts show up on the homepage / archives / RSS
+mainSections   = ["post"]
 rssFullContent = true
-favicon        = "img/favicon.png"
 
-# Accepted values: "default", "lastmod"
-# default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
-# lastmod = sort by last modified date, in descending order
-SortBy              = "default"
+DateFormat         = "2006-01-02"
+defaultTheme       = "auto"   # auto | light | dark
+disableThemeToggle = false
 
-[footer]
-    since      = 2026
-    customText = ""
+ShowReadingTime              = false
+ShowWordCount                = false
+ShowShareButtons             = false
+ShowPostNavLinks             = true
+ShowBreadCrumbs              = true
+ShowCodeCopyButtons          = true
+ShowToc                      = true
+TocOpen                      = false
+ShowRssButtonInSectionTermList = true
+ShowAllPagesInArchive        = true
+hideMeta                     = false
+comments                     = false   # giscus: set true after filling layouts/partials/comments.html
 
-[dateFormat]
-    published   = ":date_full"
-    lastUpdated = ":date_full"
+# Homepage greeting (shown above the recent-posts list)
+[homeInfoParams]
+    Title   = "jongminzz.dev 👋"
+    Content = "백엔드/인프라 엔지니어의 개발 블로그입니다. 운영하면서 부딪힌 문제와 풀어낸 과정을 기록합니다."
 
-[sidebar]
-    emoji    = "💻"
-    subtitle = "개발 블로그"
-    avatar   = "img/avatar.png"
+[[socialIcons]]
+    name = "github"
+    url  = "https://github.com/jongminzz"
 
-[article]
-    headingAnchor = true
-    math          = false
-    readingTime   = true
+[assets]
+    favicon          = "favicon.png"
+    favicon16x16     = "favicon.png"
+    favicon32x32     = "favicon.png"
+    disableHLJS      = true   # use Hugo's built-in chroma highlighting
+    disableFingerprinting = false
 
-    [article.license]
-        enabled = true
-        default = "Licensed under CC BY-NC-SA 4.0"
-
-[widgets]
-    homepage = [
-        { type = "search" },
-        { type = "archives", params = { limit = 5 } },
-        { type = "categories", params = { limit = 10 } },
-        { type = "tag-cloud", params = { limit = 10 } },
-    ]
-    page = [{ type = "toc" }]
-
-[opengraph.twitter]
-    site = ""
-    card = "summary_large_image"
-
-[colorScheme]
-    toggle  = true
-    default = "auto"
-
-## Comments
-[comments]
-    enabled  = false
-    provider = ""
-
-    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
-    # Copy the configurations you need from there and paste it here.
+# Fuse.js full-text search options (PaperMod /search/ page)
+[fuseOpts]
+    isCaseSensitive   = false
+    shouldSort        = true
+    location          = 0
+    distance          = 1000
+    threshold         = 0.4
+    minMatchCharLength = 0
+    keys              = ["title", "permalink", "summary", "content"]

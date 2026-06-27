@@ -1,5 +1,6 @@
 ---
 title: "Graceful Shutdown 이해하기"
+slug: "graceful-shutdown"
 date: 2026-04-09
 draft: true
 categories:

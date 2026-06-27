@@ -17,10 +17,8 @@
     startLevel = 2
 
 [highlight]
-    noClasses          = false
-    codeFences         = true
-    guessSyntax        = true
-    lineNoStart        = 1
-    lineNos            = true
-    lineNumbersInTable = true
-    tabWidth           = 4
+    noClasses   = false   # emit CSS classes so PaperMod's dark/light chroma styles apply
+    codeFences  = true
+    guessSyntax = true
+    lineNos     = false    # cleaner look + plays nicely with the code-copy button
+    tabWidth    = 4

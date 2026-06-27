@@ -2,12 +2,6 @@
 title: "Search"
 slug: "search"
 layout: "search"
-outputs:
-    - html
-    - json
-menu:
-    main:
-        weight: 3
-        params: 
-            icon: search
+placeholder: "검색어를 입력하세요"
+summary: "사이트 내 글 검색"
 ---

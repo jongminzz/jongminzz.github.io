@@ -1,0 +1,26 @@
+{{- /*
+  Giscus comments (GitHub Discussions).
+  This partial only renders when `params.comments = true` in params.toml.
+
+  To enable:
+    1. Make the blog's GitHub repo public and enable the Discussions tab.
+    2. Install the giscus app: https://github.com/apps/giscus
+    3. Go to https://giscus.app, enter the repo, and copy the generated
+       data-repo-id and data-category-id below.
+    4. Replace OWNER/REPO and the two TODO ids, then set comments = true.
+*/ -}}
+<script src="https://giscus.app/client.js"
+        data-repo="OWNER/REPO"
+        data-repo-id="TODO_REPO_ID"
+        data-category="Announcements"
+        data-category-id="TODO_CATEGORY_ID"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="ko"
+        crossorigin="anonymous"
+        async>
+</script>
