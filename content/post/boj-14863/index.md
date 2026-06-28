@@ -2,7 +2,7 @@
 title: "[BOJ] 14863 - 서울에서 경산까지"
 slug: "boj-14863"
 date: 2026-04-05
-draft: false
+draft: true
 categories:
     - Algorithm
 tags:
