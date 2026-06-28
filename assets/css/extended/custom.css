@@ -1,0 +1,88 @@
+/* ─── Content width: PaperMod default is 720px, widen a touch ─── */
+:root {
+    --main-width: 820px;
+}
+
+/* ─── Clickable tag chips on home/list cards ───
+   The whole card is covered by an absolutely-positioned <a class="entry-link">.
+   Lift the tags above it (position + z-index) so they're individually clickable. */
+.entry-tags {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.entry-tags li {
+    display: inline-block;
+}
+
+.entry-tags a {
+    display: block;
+    padding: 0 12px;
+    line-height: 30px;
+    font-size: 13px;
+    color: var(--secondary);
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: background 0.2s ease;
+}
+
+.entry-tags a:hover {
+    background: var(--border);
+}
+
+/* ─── Readability tuning ───
+   PaperMod defaults: body 18px / line-height 1.6, h2 32px, faint section breaks.
+   Smaller body + looser leading + clear section dividers for long-form Korean text. */
+.post-content {
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+/* Clearer paragraph breaks */
+.post-content p {
+    margin: 0 0 1.3em;
+}
+
+/* Strong, clearly-divided section headings */
+.post-content h2 {
+    margin-top: 2.5em;
+    margin-bottom: 0.9em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid var(--border);
+    font-size: 1.65em;
+    line-height: 1.3;
+}
+
+.post-content h3 {
+    margin-top: 2em;
+    margin-bottom: 0.6em;
+    font-size: 1.3em;
+    line-height: 1.35;
+}
+
+.post-content h4 {
+    margin-top: 1.6em;
+    font-size: 1.05em;
+}
+
+/* List spacing in step with the new leading */
+.post-content ul:not(:last-child),
+.post-content ol:not(:last-child) {
+    margin-bottom: 1.3em;
+}
+
+.post-content li {
+    margin-top: 0.4em;
+    line-height: 1.85;
+}
+
+/* Quotes a touch softer so they read as asides */
+.post-content blockquote {
+    margin: 1.4em 0;
+    color: var(--secondary);
+}

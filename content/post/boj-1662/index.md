@@ -1,7 +1,8 @@
 ---
 title: "[BOJ] 1662 - 압축"
+slug: "boj-1662"
 date: 2026-04-11
-draft: false
+draft: true
 categories:
     - Algorithm
 tags:

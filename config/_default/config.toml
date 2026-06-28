@@ -1,10 +1,21 @@
-baseurl      = "https://jongminzz.github.io/"
-languageCode = "ko-kr"
-title        = "jongminzz.dev"
+baseurl = "https://jongminzz.github.io/"
+locale  = "ko-kr"
+title   = "jongminzz.dev"
 
 defaultContentLanguage = "ko"
 
-hasCJKLanguage = true
+hasCJKLanguage  = true
+enableRobotsTXT = true
+buildDrafts     = false
+buildFuture     = false
+buildExpired    = false
 
 [pagination]
-    pagerSize = 5
+    pagerSize = 10
+
+# Home outputs JSON → /index.json, consumed by PaperMod's search page
+[outputs]
+    home = ["HTML", "RSS", "JSON"]
+
+[minify]
+    disableXML = true

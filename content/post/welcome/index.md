@@ -1,7 +1,8 @@
 ---
 title: "블로그를 시작합니다"
+slug: "hello-world"
 date: 2026-04-05
-draft: false
+draft: true
 categories:
     - General
 tags:
